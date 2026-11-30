@@ -13,11 +13,10 @@ I build research systems that make **assumptions, data quality, transaction cost
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-sohanhajra.com-7b2b23?style=for-the-badge&logo=githubpages&logoColor=white)](https://sohanhajra.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sohan_Hajra-1d1c1a?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sohan-hajra/)
+[![X](https://img.shields.io/badge/X-@sohan__hajra-1d1c1a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/sohan_hajra)
 [![Email](https://img.shields.io/badge/Email-sohancollege27%40gmail.com-1d1c1a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sohancollege27@gmail.com)
 
 **UIUC B.S. Mathematics & Computer Science · ACM SIGAI Author · UAE Golden Visa**
-
-<sub>The <a href="https://sohanhajra.com/">portfolio</a> tells the story. This page indexes the evidence: repositories, numbers, and code.</sub>
 
 </div>
 
@@ -36,6 +35,7 @@ Every release goes through [claimcheck](https://github.com/sohanHajra/Proposals/
 |---|---|---|---|
 | 01 | [**From Signal to Fill**](https://github.com/sohanHajra/Proposals/tree/main/01-signal-to-fill) | When market conditions are matched, does extra delay between a trading decision and its order's outcome cost price or fills? | 🟢 Released Nov 22, 2026 · Inconclusive. Primary tests null by design; a taker acting on book imbalance paid 0.52 to 0.66 bps by 500 ms, an upper end ([report](https://github.com/sohanHajra/Proposals/blob/main/01-signal-to-fill/FINAL_REPORT.md)) |
 | 01.b | [**Signal Cost Confirm**](https://github.com/sohanHajra/Proposals/tree/main/01b-signal-cost-confirm) · sequel to 01 | Do 01's two leads, the cost to a taker acting on a signal and the passive cost once marketable orders are left out, hold on twelve unseen days? | 🟢 Released Nov 25, 2026 · Supported. The signal taker's slope interval is above zero on all 12 test days, an extra 0.48 to 0.68 bps by 500 ms; the passive effect holds but is small ([write-up](https://github.com/sohanHajra/Proposals/blob/main/01b-signal-cost-confirm/README.md)) |
+| 02 | [**Cost of Latency Curve**](https://github.com/sohanHajra/Proposals/tree/main/02-cost-of-latency-curve) | Does the cost of latency on real order books fall on one curve against the price move over the delay divided by the spread, as Moallemi and Sağlam (2013) predict? | 🟡 In progress. Feasibility check done; literature review and preregistration come next ([proposal](https://github.com/sohanHajra/Proposals/blob/main/02-cost-of-latency-curve/PROPOSAL.md)) |
 
 [Proposal](https://github.com/sohanHajra/Proposals/blob/main/01-signal-to-fill/PROPOSAL.md) · [Lab notebook](https://github.com/sohanHajra/Proposals/blob/main/01-signal-to-fill/LAB_NOTEBOOK.md) · [All posts on the Writing tab](https://sohanhajra.com/#writing)
 
@@ -210,8 +210,6 @@ Full CV on the [portfolio](https://sohanhajra.com/#cv).
 
 <div align="center">
 
-[Portfolio](https://sohanhajra.com/) · [LinkedIn](https://www.linkedin.com/in/sohan-hajra/) · [Email](mailto:sohancollege27@gmail.com)
-
-<sub>Projects here are meant to be read, questioned, and inspected.</sub>
+[Portfolio](https://sohanhajra.com/) · [LinkedIn](https://www.linkedin.com/in/sohan-hajra/) · [X](https://x.com/sohan_hajra) · [Email](mailto:sohancollege27@gmail.com)
 
 </div>
