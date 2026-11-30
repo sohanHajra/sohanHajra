@@ -11,13 +11,13 @@
 
 I build research systems that make **assumptions, data quality, transaction costs, out-of-sample behavior, and failure modes** visible, not just the headline result.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-sohanhajra.github.io-7b2b23?style=for-the-badge&logo=githubpages&logoColor=white)](https://sohanhajra.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sohanhajra.com-7b2b23?style=for-the-badge&logo=githubpages&logoColor=white)](https://sohanhajra.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sohan_Hajra-1d1c1a?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sohan-hajra/)
 [![Email](https://img.shields.io/badge/Email-sohancollege27%40gmail.com-1d1c1a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sohancollege27@gmail.com)
 
 **UIUC B.S. Mathematics & Computer Science · ACM SIGAI Author · UAE Golden Visa**
 
-<sub>The <a href="https://sohanhajra.github.io/">portfolio</a> tells the story. This page indexes the evidence: repositories, numbers, and code.</sub>
+<sub>The <a href="https://sohanhajra.com/">portfolio</a> tells the story. This page indexes the evidence: repositories, numbers, and code.</sub>
 
 </div>
 
@@ -37,7 +37,7 @@ Every release goes through [claimcheck](https://github.com/sohanHajra/Proposals/
 | 01 | [**From Signal to Fill**](https://github.com/sohanHajra/Proposals/tree/main/01-signal-to-fill) | When market conditions are matched, does extra delay between a trading decision and its order's outcome cost price or fills? | 🟢 Released Nov 22, 2026 · Inconclusive. Primary tests null by design; a taker acting on book imbalance paid 0.52 to 0.66 bps by 500 ms, an upper end ([report](https://github.com/sohanHajra/Proposals/blob/main/01-signal-to-fill/FINAL_REPORT.md)) |
 | 01.b | [**Signal Cost Confirm**](https://github.com/sohanHajra/Proposals/tree/main/01b-signal-cost-confirm) · sequel to 01 | Do 01's two leads, the cost to a taker acting on a signal and the passive cost once marketable orders are left out, hold on twelve unseen days? | 🟢 Released Nov 25, 2026 · Supported. The signal taker's slope interval is above zero on all 12 test days, an extra 0.48 to 0.68 bps by 500 ms; the passive effect holds but is small ([write-up](https://github.com/sohanHajra/Proposals/blob/main/01b-signal-cost-confirm/README.md)) |
 
-[Proposal](https://github.com/sohanHajra/Proposals/blob/main/01-signal-to-fill/PROPOSAL.md) · [Lab notebook](https://github.com/sohanHajra/Proposals/blob/main/01-signal-to-fill/LAB_NOTEBOOK.md) · [All posts on the Writing tab](https://sohanhajra.github.io/#writing)
+[Proposal](https://github.com/sohanHajra/Proposals/blob/main/01-signal-to-fill/PROPOSAL.md) · [Lab notebook](https://github.com/sohanHajra/Proposals/blob/main/01-signal-to-fill/LAB_NOTEBOOK.md) · [All posts on the Writing tab](https://sohanhajra.com/#writing)
 
 ---
 
@@ -46,7 +46,7 @@ Every release goes through [claimcheck](https://github.com/sohanHajra/Proposals/
 ### 01 · Nasdaq Closing Auction Forecasting
 
 [![Repository](https://img.shields.io/badge/View_repository-Nasdaq_Auction_Research-1d1c1a?style=flat-square&logo=github)](https://github.com/sohanHajra/nasdaq-closing-auction-research)
-[![Overview](https://img.shields.io/badge/Research_overview-portfolio-7b2b23?style=flat-square)](https://sohanhajra.github.io/research/nasdaq.html)
+[![Overview](https://img.shields.io/badge/Research_overview-portfolio-7b2b23?style=flat-square)](https://sohanhajra.com/research/nasdaq.html)
 ![Python](https://img.shields.io/badge/Python-1d1c1a?style=flat-square&logo=python&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-1d1c1a?style=flat-square)
 
@@ -74,7 +74,7 @@ The part I care about most is not whether a more complicated model wins. It is w
 ### 02 · Systematic Trading Research Platform
 
 [![Repository](https://img.shields.io/badge/View_repository-Systematic_Trading_Platform-1d1c1a?style=flat-square&logo=github)](https://github.com/sohanHajra/quant_trading_system)
-[![Overview](https://img.shields.io/badge/Research_overview-portfolio-7b2b23?style=flat-square)](https://sohanhajra.github.io/research/systematic-trading.html)
+[![Overview](https://img.shields.io/badge/Research_overview-portfolio-7b2b23?style=flat-square)](https://sohanhajra.com/research/systematic-trading.html)
 ![Python](https://img.shields.io/badge/Python-1d1c1a?style=flat-square&logo=python&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-1d1c1a?style=flat-square&logo=duckdb&logoColor=white)
 
@@ -103,7 +103,7 @@ I added trade-, regime-, portfolio-, and flat-period attribution to understand w
 ### 03 · USO–WTI ETF/Futures Arbitrage · UIUC team project
 
 [![Repository](https://img.shields.io/badge/View_repository-USO%2FWTI_Arbitrage-1d1c1a?style=flat-square&logo=github)](https://github.com/sohanHajra/USO-WTI_ETF-Futures_Arbitrage-FIN_556)
-[![Overview](https://img.shields.io/badge/Project_overview-portfolio-7b2b23?style=flat-square)](https://sohanhajra.github.io/research/uso-wti.html)
+[![Overview](https://img.shields.io/badge/Project_overview-portfolio-7b2b23?style=flat-square)](https://sohanhajra.com/research/uso-wti.html)
 ![C++](https://img.shields.io/badge/C++-1d1c1a?style=flat-square&logo=cplusplus&logoColor=white)
 ![Markets](https://img.shields.io/badge/Data-IEX_%7C_NASDAQ_%7C_CME-1d1c1a?style=flat-square)
 
@@ -135,7 +135,7 @@ Undergraduate research with a multidisciplinary Penn State team, combining n-gra
 
 ## Workbench
 
-[**How much should you bet on an edge?**](https://sohanhajra.github.io/#workbench) An interactive Kelly bankroll simulator: drag the win probability, payout, and bet size, and watch 20 bankrolls compound on a log scale against the expected-growth curve g(f).
+[**How much should you bet on an edge?**](https://sohanhajra.com/#workbench) An interactive Kelly bankroll simulator: drag the win probability, payout, and bet size, and watch 20 bankrolls compound on a log scale against the expected-growth curve g(f).
 
 ---
 
@@ -175,7 +175,7 @@ An educational DEX prototype exploring AMM liquidity pools and on-chain executio
 | **RadicalX · AI Engineering Intern** | Containerized Python AI services, API integrations, prompt evaluation, MLflow and Prometheus |
 | **Penn State · Undergraduate Student Researcher** | NLP model development, evaluation, analysis, and technical writing leading to the ACM SIGAI publication |
 
-Full CV on the [portfolio](https://sohanhajra.github.io/#cv).
+Full CV on the [portfolio](https://sohanhajra.com/#cv).
 
 ---
 
@@ -210,7 +210,7 @@ Full CV on the [portfolio](https://sohanhajra.github.io/#cv).
 
 <div align="center">
 
-[Portfolio](https://sohanhajra.github.io/) · [LinkedIn](https://www.linkedin.com/in/sohan-hajra/) · [Email](mailto:sohancollege27@gmail.com)
+[Portfolio](https://sohanhajra.com/) · [LinkedIn](https://www.linkedin.com/in/sohan-hajra/) · [Email](mailto:sohancollege27@gmail.com)
 
 <sub>Projects here are meant to be read, questioned, and inspected.</sub>
 
