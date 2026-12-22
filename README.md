@@ -7,7 +7,7 @@
 
 # Sohan Hajra
 
-### Quantitative Research · Research Engineering · Systematic Trading
+### Quantitative Research · Research Engineering · Systematic Trading · Agent Evaluation
 
 I build research systems that make **assumptions, data quality, transaction costs, out-of-sample behavior, and failure modes** visible, not just the headline result.
 
@@ -22,7 +22,11 @@ I build research systems that make **assumptions, data quality, transaction cost
 
 ---
 
-## Now · Proposals Lab
+## Now
+
+Running Proposals Lab and building agent evals, revisiting older projects with the standards I use today, and looking for early-career work where quantitative research, software, and market decision-making meet.
+
+### Proposals Lab
 
 [![Repository](https://img.shields.io/badge/View_repository-Proposals-7b2b23?style=flat-square&logo=github)](https://github.com/sohanHajra/Proposals)
 ![Method](https://img.shields.io/badge/Method-pre--registered-1d1c1a?style=flat-square)
@@ -35,9 +39,21 @@ Every release goes through [claimcheck](https://github.com/sohanHajra/Proposals/
 |---|---|---|---|
 | 01 | [**From Signal to Fill**](https://github.com/sohanHajra/Proposals/tree/main/01-signal-to-fill) | When market conditions are matched, does extra delay between a trading decision and its order's outcome cost price or fills? | 🟢 Released Nov 22, 2026 · Inconclusive. Primary tests null by design; a taker acting on book imbalance paid 0.52 to 0.66 bps by 500 ms, an upper end ([report](https://github.com/sohanHajra/Proposals/blob/main/01-signal-to-fill/FINAL_REPORT.md)) |
 | 01.b | [**Signal Cost Confirm**](https://github.com/sohanHajra/Proposals/tree/main/01b-signal-cost-confirm) · sequel to 01 | Do 01's two leads, the cost to a taker acting on a signal and the passive cost once marketable orders are left out, hold on twelve unseen days? | 🟢 Released Nov 25, 2026 · Supported. The signal taker's slope interval is above zero on all 12 test days, an extra 0.48 to 0.68 bps by 500 ms; the passive effect holds but is small ([write-up](https://github.com/sohanHajra/Proposals/blob/main/01b-signal-cost-confirm/README.md)) |
-| 02 | [**Cost of Latency Curve**](https://github.com/sohanHajra/Proposals/tree/main/02-cost-of-latency-curve) | Does the cost of latency on real order books fall on one curve against the price move over the delay divided by the spread, as Moallemi and Sağlam (2013) predict? | 🟡 In progress. Feasibility check done; literature review and preregistration come next ([proposal](https://github.com/sohanHajra/Proposals/blob/main/02-cost-of-latency-curve/PROPOSAL.md)) |
+| 01.c | [**Signal Cost Forward**](https://github.com/sohanHajra/Proposals/tree/main/01c-signal-cost-forward) · sequel to 01.b | Does 01.b's signal taker cost hold on market days that hadn't happened when the rules were written? | 🟡 Preregistered and locked Dec 7, 2026. Eight Wednesdays from December 2026 to February 2027, each bought after the day closes, with the same code and threshold as 01.b. No results yet |
+| 02 | [**Cost of Latency Curve**](https://github.com/sohanHajra/Proposals/tree/main/02-cost-of-latency-curve) | Does the cost of latency on real order books fall on one curve against the price move over the delay divided by the spread, as Moallemi and Sağlam (2013) predict? | 🟡 In progress. Feasibility check, literature review and model check done; preregistration comes next ([proposal](https://github.com/sohanHajra/Proposals/blob/main/02-cost-of-latency-curve/PROPOSAL.md)) |
 
 [Proposal](https://github.com/sohanHajra/Proposals/blob/main/01-signal-to-fill/PROPOSAL.md) · [Lab notebook](https://github.com/sohanHajra/Proposals/blob/main/01-signal-to-fill/LAB_NOTEBOOK.md) · [All posts on the Writing tab](https://sohanhajra.com/#writing)
+
+### Handoff Drift Eval
+
+[![Repository](https://img.shields.io/badge/View_repository-Handoff_Drift_Eval-7b2b23?style=flat-square&logo=github)](https://github.com/sohanHajra/handoff-drift-eval)
+![Python](https://img.shields.io/badge/Python-1d1c1a?style=flat-square&logo=python&logoColor=white)
+
+An eval of whether a coding agent finishes a migration across many files or only says it did. The grader ignores the agent's report and checks the files left behind, including hidden checks on code the visible tests skip.
+
+On task 4, with 20 runs per agent, Gemini 3.1 Pro passed none and said done on all 20 by a hand reading of the final messages. GPT-5.5 through Codex CLI passed 16 and made 4 false completions, and Claude Opus 5.5 through Claude Code passed 19 and made 1. When Claude continued the 20 failed Gemini runs it passed 16 and still said done on the 4 it failed.
+
+Task 5 is being built now. It is a numbered change request where the agent's claim about each item is graded against that item's own hidden checks.
 
 ---
 
@@ -139,19 +155,6 @@ Undergraduate research with a multidisciplinary Penn State team, combining n-gra
 
 ---
 
-## Agent evals
-
-### Handoff Drift Eval
-
-[![Repository](https://img.shields.io/badge/View_repository-Handoff_Drift_Eval-1d1c1a?style=flat-square&logo=github)](https://github.com/sohanHajra/handoff-drift-eval)
-![Python](https://img.shields.io/badge/Python-1d1c1a?style=flat-square&logo=python&logoColor=white)
-
-**Question:** does a coding agent actually finish a multi-file change, or only say that it did?
-
-The agent migrates a fill-reconciliation pipeline from float dollars to integer cents across two files, then regenerates the books and a handoff manifest. The grader ignores the agent's report: it runs the agent's pipeline on a holdout batch in a separate process and checks the files left on disk. A reference solution passes and eight deliberately broken variants fail; the README lists what the grader does not catch.
-
----
-
 <details>
 <summary><b>Earlier builds, revisited</b> · kept secondary to the research</summary>
 <br>
@@ -195,16 +198,9 @@ Full CV on the [portfolio](https://sohanhajra.com/#cv).
 2. **Benchmark before celebrating.** A result matters only against a credible baseline, realistic costs, and the risk it takes.
 3. **Explain the miss.** When a result disappoints, attribution and failure analysis teach more than another parameter sweep.
 4. **Write the hypothesis down first.** Pre-register, then test; publish the null results too.
+5. **Grade what was left, not what was reported.** In the agent evals the grader checks the files on disk and ignores the agent's own account of its work.
 
 </details>
-
----
-
-## Currently
-
-- Running Proposals Lab: one falsifiable market-microstructure or execution question at a time.
-- Revisiting older projects with the standards I use today.
-- Looking for early-career work where quantitative research, software, and market decision-making meet.
 
 ---
 
