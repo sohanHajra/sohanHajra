@@ -72,7 +72,7 @@ Task 5 is being built now. It is a numbered change request where the agent's cla
 |---:|---:|---:|
 | 6 | 3 | Frozen |
 
-<details>
+<details open>
 <summary><b>Research design</b></summary>
 <br>
 
@@ -102,7 +102,7 @@ The part I care about most is not whether a more complicated model wins. It is w
 |---:|---:|---:|---:|---:|
 | 22 | 9.18% | 0.82 | -11.79% | 75.77% |
 
-<details>
+<details open>
 <summary><b>What made this project useful</b></summary>
 <br>
 
@@ -125,7 +125,7 @@ I added trade-, regime-, portfolio-, and flat-period attribution to understand w
 
 **Question:** how does a simple fair-value dislocation idea change once venue selection, inventory, order sizing, and working-order safety become real constraints?
 
-<details>
+<details open>
 <summary><b>My contribution</b></summary>
 <br>
 
@@ -155,7 +155,7 @@ Undergraduate research with a multidisciplinary Penn State team, combining n-gra
 
 ---
 
-<details>
+<details open>
 <summary><b>Earlier builds, revisited</b> · kept secondary to the research</summary>
 <br>
 
@@ -190,7 +190,7 @@ Full CV on the [portfolio](https://sohanhajra.com/#cv).
 
 ---
 
-<details>
+<details open>
 <summary><b>How I approach research</b></summary>
 <br>
 
