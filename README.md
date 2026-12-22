@@ -156,7 +156,7 @@ Undergraduate research with a multidisciplinary Penn State team, combining n-gra
 ---
 
 <details open>
-<summary><b>Earlier builds, revisited</b> · kept secondary to the research</summary>
+<summary><b>Earlier builds, revisited</b></summary>
 <br>
 
 **[Quizzo](https://github.com/sohanHajra/Quizzo)** · AI / product engineering · 2024, revisited 2026
